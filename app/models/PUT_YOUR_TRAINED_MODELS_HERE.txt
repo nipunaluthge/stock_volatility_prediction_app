@@ -1,0 +1,8 @@
+Copy these trained model files into this folder before running the app:
+
+- linear_regression_model.pkl
+- random_forest_model.pkl
+- gru_model.keras
+- sequence_scaler.pkl
+- state_feature_columns.pkl
+- fusion_config.json
